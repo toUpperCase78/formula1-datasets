@@ -163,7 +163,7 @@ Austria,10,41,Arvid Lindblad,Racing Bulls Red Bull Ford,1:07.549,1:07.155,1:07.0
 Austria,11,10,Pierre Gasly,Alpine Mercedes,1:08.038,1:07.223,,12
 Austria,12,5,Gabriel Bortoleto,Audi,1:08.035,1:07.293,,12
 Austria,13,87,Oliver Bearman,Haas Ferrari,1:08.061,1:07.523,,12
-Asutria,14,27,Nico Hulkenberg,Audi,1:08.066,1:07.611,,15
+Austria,14,27,Nico Hulkenberg,Audi,1:08.066,1:07.611,,15
 Austria,15,31,Esteban Ocon,Haas Ferrari,1:08.231,1:07.817,,15
 Austria,16,43,Franco Colapinto,Alpine Mercedes,1:07.894,1:08.171,,11
 Austria,17,55,Carlos Sainz,Williams Mercedes,1:08.252,,,9
@@ -424,7 +424,7 @@ Brazil,9,14,Fernando Alonso,Aston Martin Honda,1:32.092,1:29.072,1:30.311,23
 Brazil,10,23,Alexander Albon,Williams Mercedes,1:33.150,1:28.918,1:30.456,24
 Brazil,11,44,Lewis Hamilton,Ferrari,1:31.666,1:30.001,,13
 Brazil,12,81,Oscar Piastri,McLaren Mercedes,1:32.251,1:30.369,,20
-Brazil,13,51,Rafael Câmara,Haas Ferrari,1:32.809,1:31.515,,18
+Brazil,13,51,Rafael Camara,Haas Ferrari,1:32.809,1:31.515,,18
 Brazil,14,41,Arvid Lindblad,Racing Bulls Red Bull Ford,1:32.306,1:31.687,,16
 Brazil,15,55,Carlos Sainz,Williams Mercedes,1:32.959,1:31.785,,19
 Brazil,16,3,Max Verstappen,Red Bull Racing Red Bull Ford,1:31.238,,,9
@@ -450,9 +450,31 @@ Las Vegas,13,27,Nico Hulkenberg,Audi,1:35.710,1:35.460,,16
 Las Vegas,14,55,Carlos Sainz,Williams Mercedes,1:35.588,1:35.641,,18
 Las Vegas,15,5,Gabriel Bortoleto,Audi,1:36.149,1:35.993,,12
 Las Vegas,16,23,Alexander Albon,Williams Mercedes,1:35.856,1:36.125,,18
-Las Vegas,17,51,Rafael Câmara,Haas Ferrari,1:36.220,,,9
+Las Vegas,17,51,Rafael Camara,Haas Ferrari,1:36.220,,,9
 Las Vegas,18,11,Sergio Perez,Cadillac Ferrari,1:37.383,,,11
 Las Vegas,19,14,Fernando Alonso,Aston Martin Honda,1:37.400,,,10
 Las Vegas,20,18,Lance Stroll,Aston Martin Honda,1:37.550,,,10
 Las Vegas,21,77,Valtteri Bottas,Cadillac Ferrari,1:37.601,,,11
 Las Vegas,NC,87,Oliver Bearman,Haas Ferrari,1:48.005,,,8
+Qatar,1,63,George Russell,Mercedes,1:22.557,1:22.079,1:21.695,12
+Qatar,2,12,Kimi Antonelli,Mercedes,1:22.708,1:22.373,1:21.823,15
+Qatar,3,1,Lando Norris,McLaren Mercedes,1:22.993,1:22.540,1:22.175,15
+Qatar,4,81,Oscar Piastri,McLaren Mercedes,1:23.165,1:22.615,1:22.245,15
+Qatar,5,6,Isack Hadjar,Red Bull Racing Red Bull Ford,1:22.858,1:22.344,1:22.291,12
+Qatar,6,3,Max Verstappen,Red Bull Racing Red Bull Ford,1:22.833,1:22.435,1:22.332,12
+Qatar,7,16,Charles Leclerc,Ferrari,1:23.369,1:23.005,1:22.955,18
+Qatar,8,41,Arvid Lindblad,Racing Bulls Red Bull Ford,1:23.348,1:23.071,1:23.032,15
+Qatar,9,44,Lewis Hamilton,Ferrari,1:23.550,1:23.118,1:23.108,18
+Qatar,10,30,Liam Lawson,Racing Bulls Red Bull Ford,1:24.100,1:23.127,1:23.134,15
+Qatar,11,87,Oliver Bearman,Haas Ferrari,1:23.819,1:23.367,,12
+Qatar,12,10,Pierre Gasly,Alpine Mercedes,1:23.675,1:23.568,,12
+Qatar,13,5,Gabriel Bortoleto,Audi,1:23.985,1:23.654,,12
+Qatar,14,43,Franco Colapinto,Alpine Mercedes,1:24.274,1:23.659,,12
+Qatar,15,51,Rafael Camara,Haas Ferrari,1:24.026,1:23.863,,15
+Qatar,16,27,Nico Hulkenberg,Audi,1:23.867,1:23.899,,12
+Qatar,17,55,Carlos Sainz,Williams Mercedes,1:24.370,,,9
+Qatar,18,23,Alexander Albon,Williams Mercedes,1:24.552,,,9
+Qatar,19,14,Fernando Alonso,Aston Martin Honda,1:24.710,,,9
+Qatar,20,18,Lance Stroll,Aston Martin Honda,1:25.250,,,9
+Qatar,21,77,Valtteri Bottas,Cadillac Ferrari,1:25.363,,,9
+Qatar,22,11,Sergio Perez,Cadillac Ferrari,1:25.799,,,9
